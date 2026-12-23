@@ -1,0 +1,6 @@
+__pycache__/
+*.py[cod]
+*.blend[0-9]*
+/smart_lab.mp4
+.DS_Store
+Thumbs.db
